@@ -1,156 +1,132 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#0a0608" />
-  <title>Свидание в кино · для тебя ❤️</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8a5c2">
+  <title>Прости меня 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;700&family=Marck+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Ambient background -->
-  <div class="glow glow-1" aria-hidden="true"></div>
-  <div class="glow glow-2" aria-hidden="true"></div>
-  <div class="glow glow-3" aria-hidden="true"></div>
 
-  <!-- Floating hearts (ambient) -->
-  <div class="ambient-hearts" aria-hidden="true">
-    <span>❤</span><span>❤</span><span>❤</span>
-    <span>❤</span><span>❤</span><span>❤</span>
-  </div>
+  <div id="hearts-bg" aria-hidden="true"></div>
 
-  <div class="grain" aria-hidden="true"></div>
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__heart">💗</div>
+    <h1 class="hero__title">Прости меня...</h1>
+    <p class="hero__text" id="typewriter"></p>
+    <a href="#what-happened" class="scroll-hint">
+      <span>листай дальше</span>
+      <span class="arrow">↓</span>
+    </a>
+  </section>
 
-  <!-- ============ INTRO ============ -->
-  <section class="intro" id="intro">
-    <div class="intro-content">
-      <p class="intro-small">Специальный закрытый показ · только для тебя</p>
-      <h1 class="intro-title">Один билет.<br />Два сердца<span class="dot">.</span><span class="dot">.</span><span class="dot">.</span></h1>
-      <p class="intro-sub">Я подготовил кое-что особенное — просто долистай до конца 💌</p>
-      <button class="btn-primary pulse" id="openBtn">
-        <span class="btn-text">Открыть приглашение 💌</span>
-        <span class="btn-shine" aria-hidden="true"></span>
-      </button>
+  <!-- ============ ЧТО СЛУЧИЛОСЬ ============ -->
+  <section class="what-happened" id="what-happened">
+    <div class="what-happened__content">
+      <div class="walking-scene" aria-hidden="true">
+        <span class="walker">🚶‍♂️</span>
+        <span class="heart-mid">💗</span>
+        <span class="walker">🚶‍♀️</span>
+      </div>
+      <h2 class="section-title">Я знаю, в чём виноват</h2>
+      <p>Я обещал тебе прогулку. Ты ждала, собиралась, может быть даже надела что-то красивое...</p>
+      <p>А я задержался на работе и не пришёл. И нет, «работа» — это не оправдание. Ты была важнее, и я должен был это понимать.</p>
+      <p class="what-happened__accent">Прости меня за это 💔</p>
     </div>
   </section>
 
-  <!-- ============ MAIN ============ -->
-  <main class="main" id="main">
-    <!-- VIP LOVE TICKET -->
-    <div class="ticket-wrap">
-      <div class="ticket" id="ticket">
-        <div class="ticket-inner">
-          <div class="ticket-holo" aria-hidden="true"></div>
-          <div class="ticket-content">
-            <div class="ticket-top">
-              <span class="ticket-label">♥ Love Pass · VIP</span>
-              <span class="ticket-num">No. 001</span>
-            </div>
+  <!-- ============ ПРИЧИНЫ ============ -->
+  <section class="reasons" id="reasons">
+    <h2 class="section-title">Почему ты — моё всё</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="card__icon">😊</div>
+        <h3>Твоя улыбка</h3>
+        <p>Она способна осветить мой самый хмурый день. Когда ты улыбаешься — мир вокруг становится добрее.</p>
+      </article>
+      <article class="card">
+        <div class="card__icon">🚶‍♀️</div>
+        <h3>Наши прогулки</h3>
+        <p>За руку, по городу, куда угодно. Мне не важно куда — важно, что с тобой. И я обещаю, что следующих прогулок будет много.</p>
+      </article>
+      <article class="card">
+        <div class="card__icon">😂</div>
+        <h3>Твой смех</h3>
+        <p>Мой любимый звук на свете. Я готов на всё, чтобы слышать его снова и снова.</p>
+      </article>
+      <article class="card">
+        <div class="card__icon">🏡</div>
+        <h3>Ты — мой дом</h3>
+        <p>Где бы я ни был, рядом с тобой я чувствую себя в безопасности и покое.</p>
+      </article>
+      <article class="card">
+        <div class="card__icon">🫶</div>
+        <h3>Твоя забота</h3>
+        <p>Ты всегда чувствуешь, когда мне плохо, даже если я молчу. Это бесценно.</p>
+      </article>
+      <article class="card">
+        <div class="card__icon">💞</div>
+        <h3>Твоё сердце</h3>
+        <p>Такое тёплое и хрупкое. Я обещаю беречь его как зеницу ока.</p>
+      </article>
+    </div>
+  </section>
 
-            <h2 class="ticket-title">Кино<br /><em>для тебя</em></h2>
-            <p class="ticket-for">Для тебя, моя любимая —<br />самого дорогого человека на свете</p>
+  <!-- ============ КУПОН НА ПРОГУЛКУ ============ -->
+  <section class="coupon-section" id="coupon-section">
+    <h2 class="section-title">Мой тебе купон 🎟️</h2>
+    <p class="coupon-section__sub">Действует бессрочно. Отказаться невозможно 😌</p>
 
-            <div class="ticket-divider" aria-hidden="true">
-              <span class="divider-line"></span>
-              <span class="divider-heart">♥</span>
-              <span class="divider-line"></span>
-            </div>
-
-            <div class="ticket-info">
-              <div>
-                <span class="t-label">Фильм</span>
-                <span class="t-value">Секретный фильм,<br/>который тебе точно понравится</span>
-              </div>
-              <div>
-                <span class="t-label">Дата и время</span>
-                <span class="t-value">Суббота, 19:30</span>
-              </div>
-              <div>
-                <span class="t-label">Место</span>
-                <span class="t-value">ТРЦ «Дордой Плаза»</span>
-              </div>
-              <div>
-                <span class="t-label">Зал</span>
-                <span class="t-value">VIP · Ряд 7 · Место 7</span>
-              </div>
-            </div>
-
-            <div class="ticket-barcode">
-              <div class="barcode-lines" aria-hidden="true"></div>
-              <span class="barcode-text">LOVE · 1313 · FOREVER</span>
-            </div>
-          </div>
+    <div class="coupon" id="coupon">
+      <div class="coupon__header">
+        <span class="coupon__icon">🎟️</span>
+        <span class="coupon__title">КУПОН НА ПРОГУЛКУ</span>
+      </div>
+      <div class="coupon__body">
+        <p class="coupon__main">Одна прогулка вдвоём</p>
+        <p class="coupon__sub">Куда захочешь, когда захочешь, сколько захочешь. Работа подождёт. Телефон — в кармане.</p>
+        <div class="coupon__details">
+          <span>✓ Действует бессрочно</span>
+          <span>✓ Можно использовать сколько угодно раз</span>
+          <span>✓ Обязательно с объятиями и мороженым</span>
         </div>
+      </div>
+      <div class="coupon__footer">
+        <div class="coupon__stamp">подписано<br><span>твоим любимым 💗</span></div>
       </div>
     </div>
 
-    <!-- DETAILS -->
-    <section class="section reveal">
-      <h3 class="section-title">Наш план на вечер</h3>
-      <div class="details-grid">
-        <div class="detail-card"><span class="emoji">🎬</span><p>Секретный фильм — я выбрал его специально для тебя</p></div>
-        <div class="detail-card"><span class="emoji">🍿</span><p>Попкорн, как ты любишь</p></div>
-        <div class="detail-card"><span class="emoji">💺</span><p>Лучшие места — там, где удобно обниматься</p></div>
-        <div class="detail-card"><span class="emoji">❤️</span><p>И я рядом — весь фильм, весь вечер</p></div>
-      </div>
-    </section>
+    <button class="btn btn--coupon" id="claimCoupon">Активировать купон 💗</button>
+  </section>
 
-    <!-- BONUSES -->
-    <section class="section reveal">
-      <h3 class="section-title">Выбери, что взять в зал</h3>
-      <p class="section-sub">Тапни по карточкам — я всё организую</p>
-      <div class="chips" id="chips">
-        <button class="chip" data-key="sweet">🍿 Сладкий попкорн</button>
-        <button class="chip" data-key="cheese">🧀 Сырный попкорн</button>
-        <button class="chip" data-key="cola">🥤 Кола / Лимонад</button>
-        <button class="chip" data-key="choco">🍫 Твой любимый шоколад</button>
-        <button class="chip" data-key="hugs">🫶 Объятия весь фильм</button>
-        <button class="chip" data-key="kiss">💋 Поцелуй перед сеансом</button>
-      </div>
-    </section>
+  <!-- ============ ПРОЩЕНИЕ ============ -->
+  <section class="forgive">
+    <h2 class="section-title">Ты меня прощаешь?</h2>
+    <p class="forgive__sub">Я обещаю больше никогда не ставить работу выше тебя. И следующая прогулка — за мной 🥺</p>
+    <div class="buttons">
+      <button class="btn btn--yes" id="yesBtn">Да, прощаю 💖</button>
+      <button class="btn btn--no" id="noBtn">Нет</button>
+    </div>
+  </section>
 
-    <!-- FINAL -->
-    <section class="section final reveal" id="finalSection">
-      <p class="final-eyebrow">И самое главное...</p>
-      <h3 class="section-title big">Ты пойдёшь со мной,<br />любимая?</h3>
-      <div class="final-buttons">
-        <button class="btn-primary btn-yes" id="yesBtn">
-          <span class="btn-text">Да, я согласна! ❤️</span>
-          <span class="btn-shine" aria-hidden="true"></span>
-        </button>
-        <button class="btn-ghost" id="noBtn">Подумаю...</button>
-      </div>
-    </section>
+  <!-- ============ МОДАЛКА ============ -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__content">
+      <div class="modal__heart">💗</div>
+      <h2>Спасибо, любимая</h2>
+      <p>Обещаю: следующая прогулка — за мной. И никакая работа меня не остановит. Ты у меня самая лучшая.</p>
+      <button class="btn btn--yes" id="closeModal">Обнять 🤗</button>
+    </div>
+  </div>
 
-    <!-- CONFIRMED -->
-    <section class="section confirmed hidden" id="confirmedSection">
-      <div class="confirm-card">
-        <div class="check">♥</div>
-        <h3 class="confirm-title">Свидание подтверждено</h3>
-        <p class="confirm-text">
-          Суббота, 19:30. Билет на два сердца<br />
-          уже забронирован ❤️
-        </p>
-        <p class="confirm-quote">
-          «Самое дорогое на свете —<br />просто быть рядом с тобой»
-        </p>
-        <a class="btn-primary btn-msg" id="msgBtn" href="#" target="_blank" rel="noopener">
-          <span class="btn-text">Написать мне 💌</span>
-          <span class="btn-shine" aria-hidden="true"></span>
-        </a>
-      </div>
-    </section>
-
-    <p class="made-with-love">сделано с любовью · только для тебя</p>
-  </main>
-
-  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div id="confetti" aria-hidden="true"></div>
 
   <script src="script.js"></script>
 </body>
 </html>
+
