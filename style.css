@@ -25,7 +25,7 @@ body {
   50%      { background-position: 100% 50%; }
 }
 
-/* ============ ФОН ============ */
+/* ============ ФОНОВЫЕ СЕРДЕЧКИ ============ */
 #hearts-bg {
   position: fixed;
   inset: 0;
@@ -124,87 +124,20 @@ body {
   50%      { transform: translateY(10px); }
 }
 
-/* ============ ОБЩИЙ ЗАГОЛОВОК ============ */
-.section-title {
-  font-family: 'Marck Script', cursive;
-  font-size: clamp(36px, 6vw, 64px);
-  text-align: center;
-  color: var(--pink-dark);
-  margin-bottom: 40px;
-  text-shadow: 0 2px 14px rgba(255, 255, 255, 0.75);
-  line-height: 1.1;
-}
-
-/* ============ ЧТО СЛУЧИЛОСЬ ============ */
-.what-happened {
-  position: relative;
-  z-index: 1;
-  padding: 80px 20px 60px;
-  display: flex;
-  justify-content: center;
-}
-
-.what-happened__content {
-  max-width: 720px;
-  width: 100%;
-  background: rgba(255, 255, 255, 0.55);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  border-radius: 28px;
-  padding: 50px 40px;
-  text-align: center;
-  box-shadow: 0 15px 40px rgba(199, 61, 104, 0.15);
-}
-
-.what-happened__content p {
-  font-size: 17px;
-  line-height: 1.8;
-  margin-bottom: 14px;
-}
-
-.what-happened__accent {
-  font-family: 'Marck Script', cursive;
-  font-size: 30px !important;
-  color: var(--pink-dark);
-  margin-top: 24px !important;
-  line-height: 1.2 !important;
-}
-
-/* анимация "идём за ручку" */
-.walking-scene {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  margin-bottom: 24px;
-  font-size: 44px;
-}
-
-.walking-scene .walker {
-  display: inline-block;
-  animation: sway 2.2s ease-in-out infinite;
-}
-
-.walking-scene .walker:last-child {
-  animation-delay: 0.15s;
-}
-
-.walking-scene .heart-mid {
-  font-size: 26px;
-  animation: beat 1.4s ease-in-out infinite;
-}
-
-@keyframes sway {
-  0%, 100% { transform: translateX(-6px) rotate(-3deg); }
-  50%      { transform: translateX(6px)  rotate(3deg); }
-}
-
 /* ============ ПРИЧИНЫ ============ */
 .reasons {
   position: relative;
   z-index: 1;
   padding: 80px 20px 100px;
+}
+
+.section-title {
+  font-family: 'Marck Script', cursive;
+  font-size: clamp(36px, 6vw, 64px);
+  text-align: center;
+  color: var(--pink-dark);
+  margin-bottom: 50px;
+  text-shadow: 0 2px 14px rgba(255, 255, 255, 0.75);
 }
 
 .cards {
@@ -247,153 +180,6 @@ body {
 }
 .card p { font-size: 15px; line-height: 1.6; }
 
-/* ============ КУПОН ============ */
-.coupon-section {
-  position: relative;
-  z-index: 1;
-  padding: 60px 20px 100px;
-  text-align: center;
-}
-
-.coupon-section__sub {
-  font-size: 16px;
-  margin-bottom: 40px;
-  color: var(--plum);
-}
-
-.coupon {
-  max-width: 500px;
-  margin: 0 auto 34px;
-  background: linear-gradient(135deg, #fff5f8, #ffe0ec);
-  border-radius: 22px;
-  overflow: hidden;
-  box-shadow: 0 20px 50px rgba(199, 61, 104, 0.3);
-  position: relative;
-  transition: transform 0.4s ease;
-}
-
-.coupon:hover {
-  transform: rotate(-2deg) scale(1.03);
-}
-
-/* боковые "прорези" билета */
-.coupon::before,
-.coupon::after {
-  content: '';
-  position: absolute;
-  top: 58%;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: #c9a7eb;
-  transform: translateY(-50%);
-  box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
-  z-index: 2;
-}
-.coupon::before { left: -14px; }
-.coupon::after  { right: -14px; }
-
-.coupon__header {
-  background: linear-gradient(135deg, #ff6b9d, #e8547f);
-  color: #fff;
-  padding: 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-}
-
-.coupon__icon { font-size: 24px; }
-
-.coupon__title {
-  font-weight: 700;
-  letter-spacing: 3px;
-  font-size: 14px;
-}
-
-.coupon__body {
-  padding: 30px 26px;
-  border-bottom: 2px dashed rgba(199, 61, 104, 0.35);
-  text-align: left;
-}
-
-.coupon__main {
-  font-family: 'Marck Script', cursive;
-  font-size: 34px;
-  color: var(--pink-dark);
-  margin-bottom: 10px;
-  line-height: 1.1;
-  text-align: center;
-}
-
-.coupon__sub {
-  font-size: 14px;
-  line-height: 1.6;
-  margin-bottom: 20px;
-  text-align: center;
-  color: var(--plum);
-}
-
-.coupon__details {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  font-size: 13.5px;
-  color: var(--pink-dark);
-  font-weight: 700;
-  padding-left: 6px;
-}
-
-.coupon__footer {
-  padding: 20px 24px;
-  display: flex;
-  justify-content: flex-end;
-}
-
-.coupon__stamp {
-  font-family: 'Marck Script', cursive;
-  font-size: 17px;
-  color: var(--pink-dark);
-  transform: rotate(-8deg);
-  border: 2px dashed var(--pink-dark);
-  border-radius: 12px;
-  padding: 8px 16px;
-  line-height: 1.15;
-  opacity: 0.9;
-  text-align: center;
-}
-
-.coupon__stamp span { font-size: 13px; }
-
-.btn--coupon {
-  background: linear-gradient(135deg, #ff6b9d, #e8547f);
-  color: #fff;
-  box-shadow: 0 10px 25px rgba(232, 84, 127, 0.5);
-  font-size: 18px;
-  padding: 16px 36px;
-  border: none;
-  border-radius: 50px;
-  cursor: pointer;
-  font-family: 'Comfortaa', sans-serif;
-  font-weight: 700;
-  transition: transform .2s, box-shadow .2s, background .3s;
-}
-
-.btn--coupon:hover {
-  transform: scale(1.06);
-  box-shadow: 0 14px 35px rgba(232, 84, 127, 0.7);
-}
-
-.btn--coupon.claimed {
-  background: linear-gradient(135deg, #8be89e, #4cc97a);
-  box-shadow: 0 10px 25px rgba(76, 201, 122, 0.5);
-  cursor: default;
-}
-
-.btn--coupon.claimed:hover {
-  transform: none;
-}
-
 /* ============ ПРОЩЕНИЕ ============ */
 .forgive {
   position: relative;
@@ -410,8 +196,8 @@ body {
 .forgive__sub {
   font-size: 17px;
   margin-bottom: 40px;
-  max-width: 560px;
-  line-height: 1.65;
+  max-width: 500px;
+  line-height: 1.6;
 }
 
 .buttons {
@@ -453,6 +239,7 @@ body {
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
 }
 
+/* состояние «убегающей» кнопки */
 .btn--no.fled {
   position: fixed;
   z-index: 999;
@@ -540,13 +327,10 @@ body {
   }
 }
 
-/* ============ МОБИЛКА ============ */
+/* ============ МОБИЛЬНАЯ ВЕРСИЯ ============ */
 @media (max-width: 480px) {
   .hero__heart { font-size: 64px; }
   .btn { font-size: 17px; padding: 14px 32px; }
   .modal__content { padding: 40px 26px; }
   .modal__content h2 { font-size: 34px; }
-  .what-happened__content { padding: 36px 22px; }
-  .walking-scene { font-size: 34px; gap: 10px; }
-  .coupon__main { font-size: 28px; }
 }
