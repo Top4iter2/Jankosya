@@ -3,123 +3,114 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f8a5c2">
-  <title>Прости меня 💗</title>
+  <meta name="theme-color" content="#1a1a2e">
+  <title>Прости меня</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;700&family=Marck+Script&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;700&family=Marck+Script&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div id="hearts-bg" aria-hidden="true"></div>
-
-  <!-- ============ HERO ============ -->
-  <section class="hero">
-    <div class="hero__heart">💗</div>
-    <h1 class="hero__title">Прости меня...</h1>
-    <p class="hero__text" id="typewriter"></p>
-    <a href="#what-happened" class="scroll-hint">
-      <span>листай дальше</span>
-      <span class="arrow">↓</span>
-    </a>
-  </section>
-
-  <!-- ============ ЧТО СЛУЧИЛОСЬ ============ -->
-  <section class="what-happened" id="what-happened">
-    <div class="what-happened__content">
-      <div class="walking-scene" aria-hidden="true">
-        <span class="walker">🚶‍♂️</span>
-        <span class="heart-mid">💗</span>
-        <span class="walker">🚶‍♀️</span>
-      </div>
-      <h2 class="section-title">Я знаю, в чём виноват</h2>
-      <p>Я обещал тебе прогулку. Ты ждала, собиралась, может быть даже надела что-то красивое...</p>
-      <p>А я задержался на работе и не пришёл. И нет, «работа» — это не оправдание. Ты была важнее, и я должен был это понимать.</p>
-      <p class="what-happened__accent">Прости меня за это 💔</p>
+  <!-- ============ HERO — тёмный, драматичный ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">этот вечер</p>
+      <h1 class="hero__title">Я тебя<br><span>подвёл</span></h1>
+      <p class="hero__sub">И я знаю это. Дай мне пару минут — ниже всё, что я хочу сказать.</p>
+      <button class="scroll-btn" id="startBtn">открыть <span>↓</span></button>
     </div>
   </section>
 
-  <!-- ============ ПРИЧИНЫ ============ -->
-  <section class="reasons" id="reasons">
-    <h2 class="section-title">Почему ты — моё всё</h2>
-    <div class="cards">
-      <article class="card">
-        <div class="card__icon">😊</div>
-        <h3>Твоя улыбка</h3>
-        <p>Она способна осветить мой самый хмурый день. Когда ты улыбаешься — мир вокруг становится добрее.</p>
-      </article>
-      <article class="card">
-        <div class="card__icon">🚶‍♀️</div>
-        <h3>Наши прогулки</h3>
-        <p>За руку, по городу, куда угодно. Мне не важно куда — важно, что с тобой. И я обещаю, что следующих прогулок будет много.</p>
-      </article>
-      <article class="card">
-        <div class="card__icon">😂</div>
-        <h3>Твой смех</h3>
-        <p>Мой любимый звук на свете. Я готов на всё, чтобы слышать его снова и снова.</p>
-      </article>
-      <article class="card">
-        <div class="card__icon">🏡</div>
-        <h3>Ты — мой дом</h3>
-        <p>Где бы я ни был, рядом с тобой я чувствую себя в безопасности и покое.</p>
-      </article>
-      <article class="card">
-        <div class="card__icon">🫶</div>
-        <h3>Твоя забота</h3>
-        <p>Ты всегда чувствуешь, когда мне плохо, даже если я молчу. Это бесценно.</p>
-      </article>
-      <article class="card">
-        <div class="card__icon">💞</div>
-        <h3>Твоё сердце</h3>
-        <p>Такое тёплое и хрупкое. Я обещаю беречь его как зеницу ока.</p>
-      </article>
+  <!-- ============ SCENE — два вечера ============ -->
+  <section class="scene-section" id="scene-section">
+    <h2 class="section-title">Один вечер. Две версии.</h2>
+    <p class="scene-section__hint">Переключи и посмотри разницу ↓</p>
+
+    <div class="scene-tabs">
+      <button class="scene-tab scene-tab--active" data-scene="bad">😔 Как было</button>
+      <button class="scene-tab" data-scene="good">💗 Как должно было быть</button>
     </div>
-  </section>
 
-  <!-- ============ КУПОН НА ПРОГУЛКУ ============ -->
-  <section class="coupon-section" id="coupon-section">
-    <h2 class="section-title">Мой тебе купон 🎟️</h2>
-    <p class="coupon-section__sub">Действует бессрочно. Отказаться невозможно 😌</p>
-
-    <div class="coupon" id="coupon">
-      <div class="coupon__header">
-        <span class="coupon__icon">🎟️</span>
-        <span class="coupon__title">КУПОН НА ПРОГУЛКУ</span>
-      </div>
-      <div class="coupon__body">
-        <p class="coupon__main">Одна прогулка вдвоём</p>
-        <p class="coupon__sub">Куда захочешь, когда захочешь, сколько захочешь. Работа подождёт. Телефон — в кармане.</p>
-        <div class="coupon__details">
-          <span>✓ Действует бессрочно</span>
-          <span>✓ Можно использовать сколько угодно раз</span>
-          <span>✓ Обязательно с объятиями и мороженым</span>
+    <div class="scene" data-scene="bad">
+      <div class="scene__particles" id="scene-particles" aria-hidden="true"></div>
+      <div class="scene__content">
+        <div class="scene__characters">
+          <span class="char" id="scene-char">💁‍♀️</span>
+          <span class="scene__status" id="scene-status">20:47 — ты ждёшь</span>
+        </div>
+        <div class="scene__info">
+          <p class="scene__line"
+             data-bad="Я на работе. Обещал прийти — не пришёл."
+             data-good="Я закрываю ноутбук. Бегу к тебе.">Я на работе. Обещал прийти — не пришёл.</p>
+          <p class="scene__line scene__line--sub"
+             data-bad="Ты надела платье. Я этого даже не увидел."
+             data-good="Ты в том самом платье. Я его запомню навсегда.">Ты надела платье. Я этого даже не увидел.</p>
         </div>
       </div>
-      <div class="coupon__footer">
-        <div class="coupon__stamp">подписано<br><span>твоим любимым 💗</span></div>
-      </div>
     </div>
-
-    <button class="btn btn--coupon" id="claimCoupon">Активировать купон 💗</button>
   </section>
 
-  <!-- ============ ПРОЩЕНИЕ ============ -->
-  <section class="forgive">
-    <h2 class="section-title">Ты меня прощаешь?</h2>
-    <p class="forgive__sub">Я обещаю больше никогда не ставить работу выше тебя. И следующая прогулка — за мной 🥺</p>
+  <!-- ============ LETTER — рукописное письмо ============ -->
+  <section class="letter-section" id="letter">
+    <article class="letter">
+      <div class="letter__date">этот вечер, позже</div>
+      <h2 class="letter__title">Прости меня</h2>
+      <div class="letter__body">
+        <p class="letter__p">Я знаю, что подвёл тебя. Ты ждала, собиралась, наверное, волновалась — а я задержался на работе и не пришёл.</p>
+        <p class="letter__p">И самое паршивое — что «работа» тут не оправдание. Я мог уйти раньше. Мог предупредить. Мог выбрать тебя. Я не выбрал.</p>
+        <p class="letter__p">Ты важнее любого дедлайна. Важнее любого созвона. Важнее всего, что у меня есть.</p>
+        <p class="letter__p">И если ты дашь мне шанс — я докажу это. Не словами. А тем, что в следующий раз ты будешь ждать, а я приду. С цветами, с улыбкой, вовремя.</p>
+        <p class="letter__p letter__p--sign">Твой, полностью твой,<br>и очень сожалеющий</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- ============ CONTRACT — договор ============ -->
+  <section class="contract-section" id="contract">
+    <h2 class="section-title">Договор о прогулке</h2>
+    <p class="contract-section__sub">официально • серьёзно • бессрочно</p>
+
+    <div class="contract">
+      <div class="contract__header">
+        <span>Договор № 1</span>
+        <span>без даты</span>
+      </div>
+      <p class="contract__intro">Я, твой парень, настоящим обязуюсь:</p>
+      <ul class="contract__list">
+        <li><span class="check">✓</span> Приходить на прогулку <b>вовремя</b>. Всегда.</li>
+        <li><span class="check">✓</span> Ставить тебя <b>выше работы</b>. Каждый раз.</li>
+        <li><span class="check">✓</span> Предупреждать, если что-то идёт не по плану.</li>
+        <li><span class="check">✓</span> Носить с собой <b>мороженое</b> в качестве извинений.</li>
+        <li><span class="check">✓</span> Гулять, пока ты не скажешь «хватит». Даже если это 3 утра.</li>
+      </ul>
+      <div class="contract__footer">
+        <div class="contract__signature">
+          <div class="contract__line"></div>
+          <span>подпись: <i>твой любимый</i></span>
+        </div>
+        <div class="contract__stamp">ПОДПИСАНО<br><span>с любовью</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FORGIVE ============ -->
+  <section class="forgive" id="forgive">
+    <h2 class="section-title">Ну что, мир?</h2>
+    <p class="forgive__sub">Обещаю всё исправить. Следующая прогулка — за мной.</p>
     <div class="buttons">
       <button class="btn btn--yes" id="yesBtn">Да, прощаю 💖</button>
       <button class="btn btn--no" id="noBtn">Нет</button>
     </div>
   </section>
 
-  <!-- ============ МОДАЛКА ============ -->
+  <!-- ============ MODAL ============ -->
   <div class="modal" id="modal" aria-hidden="true">
     <div class="modal__content">
       <div class="modal__heart">💗</div>
       <h2>Спасибо, любимая</h2>
-      <p>Обещаю: следующая прогулка — за мной. И никакая работа меня не остановит. Ты у меня самая лучшая.</p>
+      <p>Значит, завтра гулять. Я заеду, куплю цветы и мороженое. Ты — самое дорогое, что у меня есть.</p>
       <button class="btn btn--yes" id="closeModal">Обнять 🤗</button>
     </div>
   </div>
@@ -129,4 +120,3 @@
   <script src="script.js"></script>
 </body>
 </html>
-
