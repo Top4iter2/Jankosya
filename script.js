@@ -1,10 +1,11 @@
 /* ============================================
-   1. ПЕЧАТАЮЩИЙСЯ ТЕКСТ (конкретное извинение)
+   1. ПЕЧАТАЮЩИЙСЯ ТЕКСТ (извинение)
    ============================================ */
 const apologyText =
-  'Я знаю, что подвёл тебя. Я обещал прогулку, а сам задержался на работе. ' +
-  'Ты ждала, а я не пришёл. И нет мне оправдания — работа не важнее тебя. ' +
-  'Прости меня, пожалуйста. Я всё исправлю 💔';
+  'Я знаю, что был неправ. Мне очень жаль, что я тебя обидел... ' +
+  'Ты — самое дорогое, что у меня есть, и меньше всего на свете ' +
+  'я хочу, чтобы ты грустила из-за меня. Пожалуйста, дай мне шанс ' +
+  'всё исправить — я обещаю быть лучше. 💗';
 
 const tw = document.getElementById('typewriter');
 let charIndex = 0;
@@ -63,27 +64,7 @@ cards.forEach((card, i) => {
 
 
 /* ============================================
-   4. КУПОН НА ПРОГУЛКУ
-   ============================================ */
-const claimBtn = document.getElementById('claimCoupon');
-
-claimBtn.addEventListener('click', () => {
-  if (claimBtn.classList.contains('claimed')) return;
-
-  claimBtn.textContent = 'Купон активирован ✓';
-  claimBtn.classList.add('claimed');
-
-  burstHearts();
-
-  // плавный скролл к финальному вопросу через 1 секунду
-  setTimeout(() => {
-    document.querySelector('.forgive').scrollIntoView({ behavior: 'smooth' });
-  }, 900);
-});
-
-
-/* ============================================
-   5. УБЕГАЮЩАЯ КНОПКА «НЕТ»
+   4. УБЕГАЮЩАЯ КНОПКА «НЕТ»
    ============================================ */
 const noBtn = document.getElementById('noBtn');
 const noTexts = [
@@ -117,6 +98,7 @@ function fleeNoBtn(e) {
   if (!fled) {
     const rect = noBtn.getBoundingClientRect();
 
+    // placeholder, чтобы кнопка «Да» не сдвинулась
     const ph = document.createElement('span');
     ph.style.width = rect.width + 'px';
     ph.style.height = rect.height + 'px';
@@ -124,6 +106,7 @@ function fleeNoBtn(e) {
     ph.style.visibility = 'hidden';
     noBtn.parentNode.insertBefore(ph, noBtn);
 
+    // фиксируем на текущей позиции без анимации
     noBtn.classList.add('fled');
     noBtn.style.transition = 'none';
     noBtn.style.left = rect.left + 'px';
@@ -149,7 +132,7 @@ noBtn.addEventListener('touchstart', fleeNoBtn, { passive: false });
 
 
 /* ============================================
-   6. КНОПКА «ДА» → МОДАЛКА + КОНФЕТТИ
+   5. КНОПКА «ДА» → МОДАЛКА + КОНФЕТТИ
    ============================================ */
 const yesBtn = document.getElementById('yesBtn');
 const modal = document.getElementById('modal');
@@ -173,10 +156,7 @@ modal.addEventListener('click', (e) => {
   if (e.target === modal) closeModal();
 });
 
-
-/* ============================================
-   7. САЛЮТ ИЗ СЕРДЕЧЕК
-   ============================================ */
+/* ---------- Салют из сердечек ---------- */
 function burstHearts() {
   const emojis = ['💖', '💗', '💕', '❤️', '💞', '🌹', '🌷', '✨'];
   for (let i = 0; i < 45; i++) {
